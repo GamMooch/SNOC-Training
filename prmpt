@@ -1,0 +1,40 @@
+Once you've installed Frontend Design, paste this into Claude Code:
+
+Redesign my existing SNOC Operations Hub to look like a professionally designed enterprise network operations platform.
+
+Design requirements:
+
+Premium enterprise SaaS appearance.
+Modern, sophisticated dark theme.
+Clean, structured dashboard layout.
+Excellent typography, spacing and alignment.
+Professional sidebar navigation.
+Beautiful but functional data tables.
+Subtle animations and hover effects.
+Clear operational status indicators.
+Consistent components throughout.
+Responsive for desktop and mobile.
+
+IMPORTANT: Avoid generic AI-generated dashboard aesthetics, excessive gradients, glowing borders, oversized cards and unnecessary decorations.
+
+Make it look like a real commercial software product designed by an experienced UI/UX team.
+
+Preserve all existing JavaScript functionality, integrations, buttons, links and application logic.
+
+Focus on improving the visual design without breaking any existing features.
+
+My recommendation
+
+For your SNOC Operations Hub v6, use:
+
+Claude Code + Frontend Design + Playwright
+
+This combination gives you:
+
+Professional visual design.
+Implementation directly in your existing code.
+Browser testing to catch visual problems.
+
+One extra tip: Tell Claude to take inspiration from Grafana, Datadog and Linear rather than typical AI-generated dashboards.
+
+That should give your application a much more polished, commercial feel.
